@@ -193,8 +193,10 @@ section{position:relative}
 .about-name{text-align:center;margin-top:20px;font-family:var(--font-brush);font-size:1.9rem;filter:url(#ink)}
 .about-name span{display:block;font-family:var(--font-caps);font-size:.85rem;letter-spacing:.2em;color:var(--crimson)}
 .about-text{font-size:1.15rem;margin-bottom:1.2em}
-.about-links{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:22px}
-.about-links .btn-ghost{font-size:.95rem;padding:11px 26px;letter-spacing:.1em;min-width:210px;text-align:center}
+.about-links{display:flex;flex-direction:column;align-items:center;gap:30px;margin-top:30px}
+.about-link-item{display:flex;flex-direction:column;align-items:center;gap:9px}
+.about-links .btn-ghost{font-size:.95rem;padding:11px 26px;letter-spacing:.1em;min-width:230px;text-align:center}
+.about-link-note{font-family:'IM Fell English',Georgia,serif;font-style:italic;font-size:.92rem;color:rgba(31,25,18,.68);letter-spacing:.02em;text-align:center;max-width:250px;line-height:1.35}
 
 /* ───────── BOOKS ───────── */
 #books{padding:110px 0}
