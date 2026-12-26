@@ -262,3 +262,7 @@ footer{padding:60px 24px 50px;text-align:center;border-top:3px solid rgba(31,25,
 .type-card .type-archetypes{margin-top:auto;font-family:'IM Fell English SC',Georgia,serif;font-size:1.05rem}
 @media(max-width:760px){.types-grid{grid-template-columns:1fr}}
 .type-card{display:flex;flex-direction:column;align-items:center}
+
+.hero-intro{max-width:660px;margin:14px auto 0;padding:0 24px;font-size:1.08rem;line-height:1.55;color:var(--ink);text-shadow:0 0 8px rgba(222,196,142,.95),0 0 18px rgba(222,196,142,.9)}
+.avatar-type-summary{max-width:760px;margin-left:auto;margin-right:auto;line-height:1.65}
+.hero-intro + .hero-btns{margin-top:26px}
