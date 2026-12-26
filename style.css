@@ -255,3 +255,10 @@ footer{padding:60px 24px 50px;text-align:center;border-top:3px solid rgba(31,25,
   .hero-tree{width:230vw;bottom:2%}
   #hero{padding-top:110px}
 }
+
+/* fuller type descriptions */
+.types-grid{grid-template-columns:repeat(2,1fr);max-width:1000px;margin-left:auto;margin-right:auto}
+.type-card .type-desc{margin-bottom:14px}
+.type-card .type-archetypes{margin-top:auto;font-family:'IM Fell English SC',Georgia,serif;font-size:1.05rem}
+@media(max-width:760px){.types-grid{grid-template-columns:1fr}}
+.type-card{display:flex;flex-direction:column;align-items:center}
